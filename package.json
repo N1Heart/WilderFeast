@@ -1,0 +1,16 @@
+{
+  "name": "wilderfeast-mesa",
+  "version": "0.3.0",
+  "description": "Tabuleiro e gerenciador de Caçadas para Wilderfeast RPG",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/fluxo.js"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.22.3",
+    "ws": "^8.23.1"
+  },
+  "private": true
+}

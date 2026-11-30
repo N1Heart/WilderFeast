@@ -1,0 +1,37 @@
+[
+  {
+    "id": "exemplo1",
+    "nome": "Javali-Brasa (exemplo)",
+    "linhagem": "Monstro de teste — substitua pelos do Bestiário",
+    "estilos": {
+      "ligeiro": 1,
+      "poderoso": 3,
+      "preciso": 0,
+      "sagaz": 1
+    },
+    "habilidades": "GOLPEAR +2, ATRAVESSAR +2, EXIBIR +1",
+    "tracos": [
+      "INVESTIDA. (Custo: 2 Ações) Aproxime-se 2 Pernadas do alvo e faça um GOLPEAR PODEROSO.",
+      "COURO GROSSO. (Passiva) Reduza à metade o Dano de ATIRAR LIGEIRO."
+    ],
+    "partes": [
+      {
+        "nome": "PRESAS",
+        "alcance": 1,
+        "ataque": "GOLPEAR",
+        "durabilidade": 20,
+        "texto": "Passiva: se acertar um GOLPEAR PODEROSO, o alvo fica Exposto.",
+        "seQuebrada": "Esta PARTE causa metade do Dano."
+      },
+      {
+        "nome": "LOMBO EM BRASA",
+        "alcance": null,
+        "ataque": "",
+        "durabilidade": 15,
+        "texto": "Passiva: no começo de cada rodada, criaturas a 0 Pernada sofrem 2 de Dano.",
+        "seQuebrada": "Perde o efeito Passivo."
+      }
+    ],
+    "comportamento": "Se ninguém estiver Preso ou Exposto, mira quem estiver mais longe — odeia quem foge."
+  }
+]

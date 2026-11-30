@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wilderfeast · Mesa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2245%22 fill=%22%2326337a%22 stroke=%22%23ea7f2e%22 stroke-width=%2210%22/%3E%3C/svg%3E" />
+</head>
+<body>
+  <header id="topo">
+    <div class="marca">WILDER<span>FEAST</span> <small>mesa</small></div>
+    <div id="topo-info"></div>
+    <div id="conexao" class="desconectado" title="Conexão">●</div>
+  </header>
+
+  <main>
+    <section id="tabuleiro-wrap">
+      <svg id="tabuleiro" viewBox="0 0 1000 805" preserveAspectRatio="xMidYMid meet"></svg>
+      <div id="vista-trilha"></div>
+      <div id="relogios-mini"></div>
+      <div id="dica-tabuleiro"></div>
+    </section>
+    <aside id="lateral">
+      <nav id="abas"></nav>
+      <div id="painel"></div>
+      <div id="log-wrap">
+        <div id="log"></div>
+        <form id="chat"><input id="chat-texto" placeholder="Mensagem para a mesa…" autocomplete="off" /><button>↵</button></form>
+      </div>
+    </aside>
+  </main>
+
+  <div id="entrada" class="oculto">
+    <form id="form-entrada" class="cartao">
+      <h1>WILDER<span>FEAST</span></h1>
+      <p>Como a matilha deve te chamar?</p>
+      <input id="nome-jogador" maxlength="30" placeholder="Seu nome" autofocus />
+      <button class="primario">Entrar na mesa</button>
+    </form>
+  </div>
+
+  <div id="toasts"></div>
+
+  <script src="nucleo.js"></script>
+  <script src="tabuleiro.js"></script>
+  <script src="cacada.js"></script>
+  <script src="banquete.js"></script>
+  <script src="trilha.js"></script>
+  <script>WF.iniciar();</script>
+</body>
+</html>
